@@ -1,0 +1,48 @@
+[
+    { 
+        "id": "P001", 
+        "name": "MacBook Air M2", 
+        "category": "Laptops", 
+        "price": 1199, 
+        "description": "Lightweight Apple laptop with M2 chip and all-day battery life." 
+    },
+
+    { 
+        "id": "P002", 
+        "name": "Dell XPS 15", 
+        "category": "Laptops", 
+        "price": 1499, "description": "High-performance Windows laptop excellent for productivity and light gaming." 
+    },
+
+    { 
+        "id": "P003", 
+        "name": "iPhone 15 Pro", 
+        "category": "Smartphones", 
+        "price": 999, 
+        "description": "Apple's flagship smartphone with titanium design and advanced camera." 
+    },
+
+    { 
+        "id": "P004", 
+        "name": "Google Pixel 8a", 
+        "category": "Smartphones", 
+        "price": 499, 
+        "description": "Budget-friendly Android phone with an incredible camera and AI features." 
+    },
+
+    { 
+        "id": "P005", 
+        "name": "Sony WH-1000XM5", 
+        "category": "Audio", 
+        "price": 398, 
+        "description": "Industry-leading noise-canceling over-ear headphones." 
+    },
+
+    { 
+        "id": "P006", 
+        "name": "Razer DeathAdder V3 Pro", 
+        "category": "Accessories", 
+        "price": 149, 
+        "description": "Ultra-lightweight wireless ergonomic esports gaming mouse." 
+    }
+]
